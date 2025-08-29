@@ -1,0 +1,56 @@
+.container{
+    display: flex; /* Ativa o flexbox para organizar os elementos filhos em linha */
+
+    flex-wrap: wrap; /* Faz os itens quebrarem para a próxima linha quando não couberem na tela */
+
+    justify-content: space-between; /* Distribui os itens e deixa o espaço igual entre eles */
+
+    padding: 20px; /* Espaçamento interno em todos os lados das divs (filhos) */
+
+    max-width: 1200px; /* Define uma largura máxima do container */
+
+    margin: 0 auto; /* Centraliza o container horizontalmente na tela */
+}
+
+.fotos{
+    width: 30%; /* Cada foto oculpa 30% largura do container (div pai) */
+
+    background-color: rgb(249, 245, 240);
+    border: 1px solid gray;
+
+    padding: 20px; /* Espaçamento interno para afastar o conteúdo da borda */
+
+    margin-bottom: 20px; /* Espaçamento de baixo de cada polaroid para separar os itens */
+
+    display: flex; /* Torna o produto tambem em um container flexbox */
+
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.fotos img{
+    width: 100%; /* Faz a imagem ocupar toda a largura do produto */
+
+    height: auto; /* Ajusta a altura proporcionalmente para nao distorcer o mozão */
+}
+
+h1{
+    margin: 0;
+    text-align: center;
+    color: rgb(156, 126, 184);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.fotos h2{
+    margin: 0;
+    text-align: center;
+    color: rgb(156, 126, 184);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.fotos p{
+    margin: 0;
+    text-align: center;
+    color: rgb(156, 126, 184);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
